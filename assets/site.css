@@ -305,6 +305,8 @@ main > section + section { padding-top: clamp(16px, 2.5vw, 32px); }
 }
 .video-stage { position: relative; aspect-ratio: 9 / 16; overflow: hidden; background: #000; }
 .video-stage iframe { position: absolute; top: 0; left: 50%; width: 316%; height: 100%; border: 0; transform: translateX(-50%); }
+.workout-video { margin: 2rem 0; }
+.workout-video figcaption { margin-top: .6rem; color: var(--muted); font-size: .9rem; text-align: center; }
 .video-copy p { max-width: 54ch; color: var(--muted); }
 .video-label { display: inline-flex; margin-top: 12px; padding: 7px 11px; border: 1px solid var(--line); border-radius: 999px; color: #cbd4e6; font-size: 0.84rem; }
 
