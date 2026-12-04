@@ -1,14 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://repchime.app/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/de/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/fr/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/latam/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/pt-br/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/ja/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/ko/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/zh-hans/</loc><lastmod>2026-08-21</lastmod></url>
-  <url><loc>https://repchime.app/zh-hant/</loc><lastmod>2026-08-21</lastmod></url>
+  <url><loc>https://repchime.app/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/de/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/fr/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/latam/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/pt-br/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ja/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ko/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hans/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hant/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://repchime.app/legals/term-of-service/</loc></url>
   <url><loc>https://repchime.app/legals/privacy/</loc></url>
+  <url><loc>https://repchime.app/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/de/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/de/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/de/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/fr/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/fr/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/fr/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/latam/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/latam/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/latam/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/pt-br/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/pt-br/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/pt-br/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ja/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ja/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ja/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ko/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ko/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/ko/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hans/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hans/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hans/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hant/guides/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hant/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://repchime.app/zh-hant/blog/end-of-work-interval/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
