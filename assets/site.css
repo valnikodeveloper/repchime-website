@@ -365,7 +365,7 @@ footer { margin-top: 96px; padding: 36px 0 46px; border-top: 1px solid var(--lin
     color: var(--muted);
     font-size: .9rem;
   }
-  .app-store-qr img { flex: none; border-radius: 20px; }
+  .app-store-qr img { flex: none; border-radius: 36px; }
   .app-store-qr span { flex: 1 1 9rem; max-width: 22ch; }
   .app-store-qr:hover span, .app-store-qr:focus-visible span { text-decoration: underline; }
   .feature-grid { grid-template-columns: repeat(3, 1fr); }
